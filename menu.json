@@ -1,0 +1,6932 @@
+{
+  "platform": "Eatzo",
+  "service_area": {
+    "hub": "Kalanwali Mandi",
+    "state": "Haryana",
+    "country": "India",
+    "radius_km": 22,
+    "notes": "Covers Kalanwali Mandi and surrounding villages within a 20-22 km radius"
+  },
+  "commission_range_percent": {
+    "min": 20,
+    "max": 30
+  },
+  "restaurants": {
+    "rest_01": {
+      "id": "rest_01",
+      "name": "Dad Of Foods",
+      "phone": "7027500034",
+      "area": "Odhan Road, New Anaj Mandi Gate",
+      "address": "Odhan Road, New Anaj Mandi Gate",
+      "distance_km": 1.5,
+      "commission_percent": 30,
+      "commissionPercent": 30,
+      "is_open": true,
+      "categories": [
+        "Boneless Chicken",
+        "Chicken",
+        "Paneer & Egg",
+        "Snacks & Starters",
+        "Salad"
+      ],
+      "menu": [
+        {
+          "id": "item_101",
+          "name": "Boneless Lemon Chicken",
+          "category": "Boneless Chicken",
+          "price": 420,
+          "price_inr": 420,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 420
+            },
+            {
+              "name": "Full",
+              "price": 660
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_102",
+          "name": "Boneless Jeera Chicken",
+          "category": "Boneless Chicken",
+          "price": 420,
+          "price_inr": 420,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 420
+            },
+            {
+              "name": "Full",
+              "price": 660
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_103",
+          "name": "KFC Chicken Pakoda",
+          "category": "Boneless Chicken",
+          "price": 420,
+          "price_inr": 420,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 420
+            },
+            {
+              "name": "Full",
+              "price": 780
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_104",
+          "name": "Boneless Chicken Pakoda",
+          "category": "Boneless Chicken",
+          "price": 420,
+          "price_inr": 420,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 420
+            },
+            {
+              "name": "Full",
+              "price": 660
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_105",
+          "name": "Boneless Tari Chicken",
+          "category": "Boneless Chicken",
+          "price": 420,
+          "price_inr": 420,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 420
+            },
+            {
+              "name": "Full",
+              "price": 660
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_106",
+          "name": "Boneless Punjabi Chicken",
+          "category": "Boneless Chicken",
+          "price": 420,
+          "price_inr": 420,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 420
+            },
+            {
+              "name": "Full",
+              "price": 660
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_107",
+          "name": "Boneless Butter Chicken",
+          "category": "Boneless Chicken",
+          "price": 480,
+          "price_inr": 480,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 480
+            },
+            {
+              "name": "Full",
+              "price": 840
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_108",
+          "name": "Boneless Kadai Chicken",
+          "category": "Boneless Chicken",
+          "price": 480,
+          "price_inr": 480,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 480
+            },
+            {
+              "name": "Full",
+              "price": 840
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_109",
+          "name": "Boneless Chilli Chicken",
+          "category": "Boneless Chicken",
+          "price": 480,
+          "price_inr": 480,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 480
+            },
+            {
+              "name": "Full",
+              "price": 840
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_110",
+          "name": "Boneless Rara Chicken",
+          "category": "Boneless Chicken",
+          "price": 480,
+          "price_inr": 480,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 480
+            },
+            {
+              "name": "Full",
+              "price": 840
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_111",
+          "name": "Punjabi Chicken",
+          "category": "Chicken",
+          "price": 360,
+          "price_inr": 360,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 360
+            },
+            {
+              "name": "Full",
+              "price": 600
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_112",
+          "name": "Butter Chicken",
+          "category": "Chicken",
+          "price": 420,
+          "price_inr": 420,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 420
+            },
+            {
+              "name": "Full",
+              "price": 780
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_113",
+          "name": "Kadai Chicken",
+          "category": "Chicken",
+          "price": 420,
+          "price_inr": 420,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 420
+            },
+            {
+              "name": "Full",
+              "price": 780
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_114",
+          "name": "Chilli Chicken",
+          "category": "Chicken",
+          "price": 420,
+          "price_inr": 420,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 420
+            },
+            {
+              "name": "Full",
+              "price": 780
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_115",
+          "name": "Rara Chicken",
+          "category": "Chicken",
+          "price": 420,
+          "price_inr": 420,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 420
+            },
+            {
+              "name": "Full",
+              "price": 780
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_116",
+          "name": "Lemon Chicken",
+          "category": "Chicken",
+          "price": 360,
+          "price_inr": 360,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 360
+            },
+            {
+              "name": "Full",
+              "price": 600
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_117",
+          "name": "Jeera Chicken",
+          "category": "Chicken",
+          "price": 360,
+          "price_inr": 360,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 360
+            },
+            {
+              "name": "Full",
+              "price": 600
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_118",
+          "name": "Chicken Pakoda",
+          "category": "Chicken",
+          "price": 360,
+          "price_inr": 360,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 360
+            },
+            {
+              "name": "Full",
+              "price": 600
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_119",
+          "name": "Tari Chicken",
+          "category": "Chicken",
+          "price": 360,
+          "price_inr": 360,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 360
+            },
+            {
+              "name": "Full",
+              "price": 600
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_120",
+          "name": "Green Salad",
+          "category": "Salad",
+          "price": 60,
+          "price_inr": 60,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_121",
+          "name": "Cream Salad",
+          "category": "Salad",
+          "price": 145,
+          "price_inr": 145,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_122",
+          "name": "Kachumber Salad",
+          "category": "Salad",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_123",
+          "name": "Shahi Paneer",
+          "category": "Paneer & Egg",
+          "price": 170,
+          "price_inr": 170,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 170
+            },
+            {
+              "name": "Full",
+              "price": 290
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_124",
+          "name": "Kadai Paneer",
+          "category": "Paneer & Egg",
+          "price": 170,
+          "price_inr": 170,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 170
+            },
+            {
+              "name": "Full",
+              "price": 290
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_125",
+          "name": "Paneer Bhurji",
+          "category": "Paneer & Egg",
+          "price": 215,
+          "price_inr": 215,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_126",
+          "name": "Egg Pakoda",
+          "category": "Paneer & Egg",
+          "price": 180,
+          "price_inr": 180,
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_127",
+          "name": "Egg Bhurji",
+          "category": "Paneer & Egg",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_128",
+          "name": "Egg Omelette",
+          "category": "Paneer & Egg",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_129",
+          "name": "Egg Curry",
+          "category": "Paneer & Egg",
+          "price": 190,
+          "price_inr": 190,
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_130",
+          "name": "Half Fry Egg",
+          "category": "Paneer & Egg",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_131",
+          "name": "Peanut Masala",
+          "category": "Snacks & Starters",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_132",
+          "name": "Chana Chaat",
+          "category": "Snacks & Starters",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_133",
+          "name": "Chana Masala",
+          "category": "Snacks & Starters",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_134",
+          "name": "Masala Papad",
+          "category": "Snacks & Starters",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_135",
+          "name": "Sweet Corn",
+          "category": "Snacks & Starters",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_136",
+          "name": "Fry Papad",
+          "category": "Snacks & Starters",
+          "price": 35,
+          "price_inr": 35,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_137",
+          "name": "Dry Papad",
+          "category": "Snacks & Starters",
+          "price": 25,
+          "price_inr": 25,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_138",
+          "name": "Potato Finger",
+          "category": "Snacks & Starters",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_139",
+          "name": "Potato Chilli",
+          "category": "Snacks & Starters",
+          "price": 190,
+          "price_inr": 190,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_140",
+          "name": "Crispy Potato Finger",
+          "category": "Snacks & Starters",
+          "price": 145,
+          "price_inr": 145,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_141",
+          "name": "Chilli Cheese",
+          "category": "Snacks & Starters",
+          "price": 215,
+          "price_inr": 215,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 215
+            },
+            {
+              "name": "Full",
+              "price": 335
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_142",
+          "name": "Cheese Finger",
+          "category": "Snacks & Starters",
+          "price": 180,
+          "price_inr": 180,
+          "is_veg": true,
+          "available": true
+        }
+      ]
+    },
+    "rest_02": {
+      "id": "rest_02",
+      "name": "Sodhi Family Restaurant",
+      "area": "Kalanwali Mandi",
+      "address": "Kalanwali Mandi",
+      "distance_km": 1.0,
+      "commission_percent": 30,
+      "commissionPercent": 30,
+      "is_open": true,
+      "categories": [
+        "Noodles & Maggi",
+        "Chinese & Momos",
+        "Snacks & Starters",
+        "Chaap & Tikka",
+        "Beverages & Shakes",
+        "Sandwich & Wrap",
+        "Burger",
+        "Pizza",
+        "Salad"
+      ],
+      "menu": [
+        {
+          "id": "item_201",
+          "name": "Veg Noodles",
+          "category": "Noodles & Maggi",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_202",
+          "name": "Paneer Noodles",
+          "category": "Noodles & Maggi",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_203",
+          "name": "Singapuri Noodles",
+          "category": "Noodles & Maggi",
+          "price": 145,
+          "price_inr": 145,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_204",
+          "name": "Hakka Noodles",
+          "category": "Noodles & Maggi",
+          "price": 150,
+          "price_inr": 150,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_205",
+          "name": "Plain Maggi",
+          "category": "Noodles & Maggi",
+          "price": 60,
+          "price_inr": 60,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_206",
+          "name": "Veg Maggi",
+          "category": "Noodles & Maggi",
+          "price": 70,
+          "price_inr": 70,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_207",
+          "name": "Paneer Veg Maggi",
+          "category": "Noodles & Maggi",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_208",
+          "name": "Cheese Chilli Dry",
+          "category": "Chinese & Momos",
+          "price": 180,
+          "price_inr": 180,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_209",
+          "name": "Cheese Chilli Gravy",
+          "category": "Chinese & Momos",
+          "price": 205,
+          "price_inr": 205,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_210",
+          "name": "Manchurian Dry",
+          "category": "Chinese & Momos",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_211",
+          "name": "Manchurian Gravy",
+          "category": "Chinese & Momos",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_212",
+          "name": "Chilli Potato",
+          "category": "Chinese & Momos",
+          "price": 145,
+          "price_inr": 145,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_213",
+          "name": "Honey Chilli Potato",
+          "category": "Chinese & Momos",
+          "price": 155,
+          "price_inr": 155,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_214",
+          "name": "Spring Roll",
+          "category": "Snacks & Starters",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_215",
+          "name": "Cheese Corn Roll",
+          "category": "Snacks & Starters",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_216",
+          "name": "Cheese Finger",
+          "category": "Snacks & Starters",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_217",
+          "name": "Paneer Cubes",
+          "category": "Snacks & Starters",
+          "price": 70,
+          "price_inr": 70,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_218",
+          "name": "Green Salad",
+          "category": "Salad",
+          "price": 70,
+          "price_inr": 70,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_219",
+          "name": "Peanut Chaat",
+          "category": "Snacks & Starters",
+          "price": 60,
+          "price_inr": 60,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_220",
+          "name": "Pav Bhaji",
+          "category": "Snacks & Starters",
+          "price": 70,
+          "price_inr": 70,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_221",
+          "name": "Extra Pav",
+          "category": "Snacks & Starters",
+          "price": 25,
+          "price_inr": 25,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_222",
+          "name": "Veg Steam Momos",
+          "category": "Chinese & Momos",
+          "price": 85,
+          "price_inr": 85,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_223",
+          "name": "Veg Fried Momos",
+          "category": "Chinese & Momos",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_224",
+          "name": "Gravy Momos",
+          "category": "Chinese & Momos",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_225",
+          "name": "Crunchy Momos",
+          "category": "Chinese & Momos",
+          "price": 145,
+          "price_inr": 145,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_226",
+          "name": "Malai Chaap",
+          "category": "Chaap & Tikka",
+          "price": 120,
+          "price_inr": 120,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 120
+            },
+            {
+              "name": "Full",
+              "price": 240
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_227",
+          "name": "Afghani Chaap",
+          "category": "Chaap & Tikka",
+          "price": 120,
+          "price_inr": 120,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 120
+            },
+            {
+              "name": "Full",
+              "price": 240
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_228",
+          "name": "Masala Chaap",
+          "category": "Chaap & Tikka",
+          "price": 120,
+          "price_inr": 120,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 120
+            },
+            {
+              "name": "Full",
+              "price": 240
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_229",
+          "name": "Achari Chaap",
+          "category": "Chaap & Tikka",
+          "price": 120,
+          "price_inr": 120,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 120
+            },
+            {
+              "name": "Full",
+              "price": 240
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_230",
+          "name": "Garlic Chaap",
+          "category": "Chaap & Tikka",
+          "price": 120,
+          "price_inr": 120,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 120
+            },
+            {
+              "name": "Full",
+              "price": 240
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_231",
+          "name": "Lemon Chaap",
+          "category": "Chaap & Tikka",
+          "price": 120,
+          "price_inr": 120,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 120
+            },
+            {
+              "name": "Full",
+              "price": 240
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_232",
+          "name": "Crunchy Chaap",
+          "category": "Chaap & Tikka",
+          "price": 180,
+          "price_inr": 180,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 180
+            },
+            {
+              "name": "Full",
+              "price": 300
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_233",
+          "name": "Malai Paneer Tikka",
+          "category": "Chaap & Tikka",
+          "price": 145,
+          "price_inr": 145,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 145
+            },
+            {
+              "name": "Full",
+              "price": 240
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_234",
+          "name": "Afghani Paneer Tikka",
+          "category": "Chaap & Tikka",
+          "price": 145,
+          "price_inr": 145,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 145
+            },
+            {
+              "name": "Full",
+              "price": 240
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_235",
+          "name": "Masala Paneer Tikka",
+          "category": "Chaap & Tikka",
+          "price": 145,
+          "price_inr": 145,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 145
+            },
+            {
+              "name": "Full",
+              "price": 240
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_236",
+          "name": "Garlic Paneer Tikka",
+          "category": "Chaap & Tikka",
+          "price": 145,
+          "price_inr": 145,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 145
+            },
+            {
+              "name": "Full",
+              "price": 240
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_237",
+          "name": "Chaap Tikka",
+          "category": "Chaap & Tikka",
+          "price": 145,
+          "price_inr": 145,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 145
+            },
+            {
+              "name": "Full",
+              "price": 240
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_238",
+          "name": "Achari Paneer Tikka",
+          "category": "Chaap & Tikka",
+          "price": 145,
+          "price_inr": 145,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 145
+            },
+            {
+              "name": "Full",
+              "price": 240
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_239",
+          "name": "Lemon Paneer Tikka",
+          "category": "Chaap & Tikka",
+          "price": 145,
+          "price_inr": 145,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 145
+            },
+            {
+              "name": "Full",
+              "price": 240
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_240",
+          "name": "Hot Coffee",
+          "category": "Beverages & Shakes",
+          "price": 50,
+          "price_inr": 50,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_241",
+          "name": "Cold Coffee",
+          "category": "Beverages & Shakes",
+          "price": 85,
+          "price_inr": 85,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_242",
+          "name": "Cold Sandwich",
+          "category": "Sandwich & Wrap",
+          "price": 60,
+          "price_inr": 60,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_243",
+          "name": "Spicy Sandwich",
+          "category": "Sandwich & Wrap",
+          "price": 70,
+          "price_inr": 70,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_244",
+          "name": "Tandoori Sandwich",
+          "category": "Sandwich & Wrap",
+          "price": 85,
+          "price_inr": 85,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_245",
+          "name": "Corn & Paneer Sandwich",
+          "category": "Sandwich & Wrap",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_246",
+          "name": "Cheese Sandwich",
+          "category": "Sandwich & Wrap",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_247",
+          "name": "Strawberry Shake",
+          "category": "Beverages & Shakes",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_248",
+          "name": "Butter Scotch Shake",
+          "category": "Beverages & Shakes",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_249",
+          "name": "Vanilla Shake",
+          "category": "Beverages & Shakes",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_250",
+          "name": "Mango Shake",
+          "category": "Beverages & Shakes",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_251",
+          "name": "Stuffed Garlic",
+          "category": "Snacks & Starters",
+          "price": 155,
+          "price_inr": 155,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_252",
+          "name": "Choco Lava",
+          "category": "Beverages & Shakes",
+          "price": 70,
+          "price_inr": 70,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_253",
+          "name": "White Sauce Pasta",
+          "category": "Snacks & Starters",
+          "price": 145,
+          "price_inr": 145,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_254",
+          "name": "Red Sauce Pasta",
+          "category": "Snacks & Starters",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_255",
+          "name": "Peri Peri Fries",
+          "category": "Snacks & Starters",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_256",
+          "name": "Mix Handi Pasta",
+          "category": "Snacks & Starters",
+          "price": 155,
+          "price_inr": 155,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_257",
+          "name": "French Fries",
+          "category": "Snacks & Starters",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_258",
+          "name": "Masala Fries",
+          "category": "Snacks & Starters",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_259",
+          "name": "Mexican Wrap",
+          "category": "Sandwich & Wrap",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_260",
+          "name": "Makhni Wrap",
+          "category": "Sandwich & Wrap",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_261",
+          "name": "Aloo Tikki Burger",
+          "category": "Burger",
+          "price": 50,
+          "price_inr": 50,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_262",
+          "name": "Royal Burger",
+          "category": "Burger",
+          "price": 60,
+          "price_inr": 60,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_263",
+          "name": "Delight Burger",
+          "category": "Burger",
+          "price": 70,
+          "price_inr": 70,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_264",
+          "name": "Cheese Burger",
+          "category": "Burger",
+          "price": 85,
+          "price_inr": 85,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_265",
+          "name": "Punjabi Burger",
+          "category": "Burger",
+          "price": 110,
+          "price_inr": 110,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_266",
+          "name": "Punjabi Tadka Pizza",
+          "category": "Pizza",
+          "description": "Onion capsicum tomato jalapeno paneer corn",
+          "price": 240,
+          "price_inr": 240,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 240
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 420
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 660
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_267",
+          "name": "Tandoori Pizza",
+          "category": "Pizza",
+          "description": "Onion capsicum mushroom corn paneer",
+          "price": 240,
+          "price_inr": 240,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 240
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 420
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 660
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_268",
+          "name": "Exotica Pizza",
+          "category": "Pizza",
+          "description": "Capsicum red paprika jalapeno paneer corn black olive",
+          "price": 240,
+          "price_inr": 240,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 240
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 420
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 660
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_269",
+          "name": "Veg Stack Pizza",
+          "category": "Pizza",
+          "description": "Onion capsicum tomato paneer corn red paprika",
+          "price": 240,
+          "price_inr": 240,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 240
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 420
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 660
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_270",
+          "name": "Makhni Pizza",
+          "category": "Pizza",
+          "description": "Onion mushroom paneer jalapeno makhani sauce",
+          "price": 240,
+          "price_inr": 240,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 240
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 420
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 660
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_271",
+          "name": "Veg Double Pizza (Pizza Mania) - Onion + Capsicum",
+          "category": "Pizza",
+          "description": "Onion + Capsicum",
+          "price": 95,
+          "price_inr": 95,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 95
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_272",
+          "name": "Veg Double Pizza (Pizza Mania) - Sweet Corn + Onion",
+          "category": "Pizza",
+          "description": "Sweet corn + onion",
+          "price": 95,
+          "price_inr": 95,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 95
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_273",
+          "name": "Veg Double Pizza (Pizza Mania) - Capsicum + Sweet Corn",
+          "category": "Pizza",
+          "description": "Capsicum + Sweet Corn",
+          "price": 95,
+          "price_inr": 95,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 95
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_274",
+          "name": "Veg Double Pizza (Pizza Mania) - Tomato + Onion",
+          "category": "Pizza",
+          "description": "Tomato + Onion",
+          "price": 95,
+          "price_inr": 95,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 95
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_275",
+          "name": "Simply Veg Pizza - Cheese + Corn",
+          "category": "Pizza",
+          "description": "Cheese + Corn",
+          "price": 120,
+          "price_inr": 120,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 120
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 240
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 360
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_276",
+          "name": "Simply Veg Pizza - Cheese & Tomato",
+          "category": "Pizza",
+          "description": "Cheese & Tomato",
+          "price": 120,
+          "price_inr": 120,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 120
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 240
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 360
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_277",
+          "name": "Simply Veg Pizza - Margherita (Single Cheese)",
+          "category": "Pizza",
+          "description": "Margherita (Single Cheese)",
+          "price": 120,
+          "price_inr": 120,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 120
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 240
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 360
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_278",
+          "name": "Corn Feast Pizza",
+          "category": "Pizza",
+          "description": "Onion capsicum & Sweet Corn (with cheese)",
+          "price": 170,
+          "price_inr": 170,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 170
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 320
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 530
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_279",
+          "name": "Country Feast Pizza",
+          "category": "Pizza",
+          "description": "Onion capsicum & Fresh tomato single Cheese",
+          "price": 170,
+          "price_inr": 170,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 170
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 320
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 530
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_280",
+          "name": "Farm Fresh Pizza",
+          "category": "Pizza",
+          "description": "Onion capsicum Fresh Tomato mushroom & single Cheese",
+          "price": 170,
+          "price_inr": 170,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 170
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 330
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 530
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_281",
+          "name": "Mexican Green Wave Pizza",
+          "category": "Pizza",
+          "description": "Onion capsicum Fresh tomato & jalapeno & single Cheese",
+          "price": 170,
+          "price_inr": 170,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 170
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 330
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 530
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_282",
+          "name": "Margherita Pizza (Double Cheese)",
+          "category": "Pizza",
+          "description": "Loaded with extra cheese",
+          "price": 170,
+          "price_inr": 170,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 170
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 330
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 530
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_283",
+          "name": "Pappy Paneer Pizza",
+          "category": "Pizza",
+          "description": "Crispy capsicum red paprika & paneer single Cheese",
+          "price": 220,
+          "price_inr": 220,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 220
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 360
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 570
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_284",
+          "name": "Hawaiian Delight Pizza",
+          "category": "Pizza",
+          "description": "Onion paneer & Red paprika single Cheese",
+          "price": 220,
+          "price_inr": 220,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 220
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 360
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 570
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_285",
+          "name": "Classic Pizza",
+          "category": "Pizza",
+          "description": "Corn jalapeno & black olives single Cheese",
+          "price": 220,
+          "price_inr": 220,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 220
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 360
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 570
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_286",
+          "name": "Cheese Kurkure Pizza",
+          "category": "Pizza",
+          "description": "Onion capsicum jalapeno kurkure & single Cheese",
+          "price": 220,
+          "price_inr": 220,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 220
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 360
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 570
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_287",
+          "name": "Spicy Delight Pizza",
+          "category": "Pizza",
+          "description": "Corn jalapeno & Red paprika",
+          "price": 220,
+          "price_inr": 220,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 220
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 360
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 570
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_288",
+          "name": "Veggie Paradise Pizza",
+          "category": "Pizza",
+          "description": "Crisp capsicum red paprika corn & black olives",
+          "price": 220,
+          "price_inr": 220,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 220
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 360
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 570
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_289",
+          "name": "Tandoori Paneer Sandwich",
+          "category": "Sandwich & Wrap",
+          "price": 85,
+          "price_inr": 85,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_290",
+          "name": "Tikki Sub",
+          "category": "Sandwich & Wrap",
+          "price": 130,
+          "price_inr": 130,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_291",
+          "name": "Paneer Tikka Sub",
+          "category": "Sandwich & Wrap",
+          "price": 155,
+          "price_inr": 155,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_292",
+          "name": "Mix Sub",
+          "category": "Sandwich & Wrap",
+          "price": 180,
+          "price_inr": 180,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_293",
+          "name": "Special Sub",
+          "category": "Sandwich & Wrap",
+          "price": 220,
+          "price_inr": 220,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_294",
+          "name": "Mexican Wrap",
+          "category": "Sandwich & Wrap",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_295",
+          "name": "Sweet Chilli Wrap",
+          "category": "Sandwich & Wrap",
+          "price": 110,
+          "price_inr": 110,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_296",
+          "name": "Paneer Wrap",
+          "category": "Sandwich & Wrap",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_297",
+          "name": "Crazy Cheese Wrap",
+          "category": "Sandwich & Wrap",
+          "price": 155,
+          "price_inr": 155,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_298",
+          "name": "Makhni Wrap",
+          "category": "Sandwich & Wrap",
+          "price": 155,
+          "price_inr": 155,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_299",
+          "name": "Tandoori Mix Sauce Pasta",
+          "category": "Snacks & Starters",
+          "price": 170,
+          "price_inr": 170,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_300",
+          "name": "Calazone Ultimate",
+          "category": "Snacks & Starters",
+          "price": 145,
+          "price_inr": 145,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_301",
+          "name": "Calazone Cheese",
+          "category": "Snacks & Starters",
+          "price": 170,
+          "price_inr": 170,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_302",
+          "name": "Paneer Parcel",
+          "category": "Snacks & Starters",
+          "price": 170,
+          "price_inr": 170,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_303",
+          "name": "Cheese Paneer Parcel",
+          "category": "Snacks & Starters",
+          "price": 190,
+          "price_inr": 190,
+          "is_veg": true,
+          "available": true
+        }
+      ]
+    },
+    "rest_03": {
+      "id": "rest_03",
+      "name": "Sonu Variety Store Cake",
+      "area": "Kalanwali Mandi",
+      "address": "Kalanwali Mandi",
+      "distance_km": 1.0,
+      "commission_percent": 30,
+      "commissionPercent": 30,
+      "is_open": true,
+      "categories": [
+        "Cake"
+      ],
+      "menu": [
+        {
+          "id": "item_304",
+          "name": "Fruit Cake",
+          "category": "Cake",
+          "price": 330,
+          "price_inr": 330,
+          "variants": [
+            {
+              "name": "1 Pound",
+              "price": 330
+            },
+            {
+              "name": "2 Pound",
+              "price": 650
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_305",
+          "name": "Chocolate Cake",
+          "category": "Cake",
+          "price": 330,
+          "price_inr": 330,
+          "variants": [
+            {
+              "name": "1 Pound",
+              "price": 330
+            },
+            {
+              "name": "2 Pound",
+              "price": 650
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_306",
+          "name": "Pineapple Cake",
+          "category": "Cake",
+          "price": 330,
+          "price_inr": 330,
+          "variants": [
+            {
+              "name": "1 Pound",
+              "price": 330
+            },
+            {
+              "name": "2 Pound",
+              "price": 650
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_307",
+          "name": "Red Velvet Cake",
+          "category": "Cake",
+          "price": 330,
+          "price_inr": 330,
+          "variants": [
+            {
+              "name": "1 Pound",
+              "price": 330
+            },
+            {
+              "name": "2 Pound",
+              "price": 650
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_308",
+          "name": "Vanilla Strawberry Cake",
+          "category": "Cake",
+          "price": 330,
+          "price_inr": 330,
+          "variants": [
+            {
+              "name": "1 Pound",
+              "price": 330
+            },
+            {
+              "name": "2 Pound",
+              "price": 650
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_309",
+          "name": "Choco Vanilla Cake",
+          "category": "Cake",
+          "price": 330,
+          "price_inr": 330,
+          "variants": [
+            {
+              "name": "1 Pound",
+              "price": 330
+            },
+            {
+              "name": "2 Pound",
+              "price": 650
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_310",
+          "name": "Butter Scotch Cake",
+          "category": "Cake",
+          "price": 330,
+          "price_inr": 330,
+          "variants": [
+            {
+              "name": "1 Pound",
+              "price": 330
+            },
+            {
+              "name": "2 Pound",
+              "price": 650
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        }
+      ]
+    },
+    "rest_04": {
+      "id": "rest_04",
+      "name": "Rancho Cafe",
+      "area": "Kalanwali Mandi",
+      "address": "Kalanwali Mandi",
+      "distance_km": 1.0,
+      "commission_percent": 30,
+      "commissionPercent": 30,
+      "is_open": true,
+      "categories": [
+        "Burger",
+        "Fries",
+        "Sandwich & Sub",
+        "Pizza",
+        "Wrap & Roll",
+        "Snacks & Starters",
+        "Salad",
+        "Combos",
+        "Shakes & Cold Coffee",
+        "Summer Coolers & Mocktail"
+      ],
+      "menu": [
+        {
+          "id": "item_401",
+          "name": "M/C Burger",
+          "category": "Burger",
+          "description": "Honey mint & Aloo Tikki",
+          "price": 60,
+          "price_inr": 60,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_402",
+          "name": "Paneer Blast Burger",
+          "category": "Burger",
+          "description": "Chilli garlic & Mix veg tikki",
+          "price": 80,
+          "price_inr": 80,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_403",
+          "name": "Tandoori Cheese Burger",
+          "category": "Burger",
+          "description": "Tandoori & Cheese slice",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_404",
+          "name": "Thousand Island Fries",
+          "category": "Fries",
+          "price": 130,
+          "price_inr": 130,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_405",
+          "name": "Tandoori Cheese Fries",
+          "category": "Fries",
+          "price": 130,
+          "price_inr": 130,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_406",
+          "name": "Spicy Makhni Fries",
+          "category": "Fries",
+          "price": 130,
+          "price_inr": 130,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_407",
+          "name": "Golden French Fries",
+          "category": "Fries",
+          "description": "With dip",
+          "price": 100,
+          "price_inr": 100,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_408",
+          "name": "Peri Peri Fries",
+          "category": "Fries",
+          "description": "With dip",
+          "price": 130,
+          "price_inr": 130,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_409",
+          "name": "Masala Fries",
+          "category": "Fries",
+          "description": "With dip",
+          "price": 130,
+          "price_inr": 130,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_410",
+          "name": "Cold Sandwich",
+          "category": "Sandwich & Sub",
+          "description": "4 slice",
+          "price": 70,
+          "price_inr": 70,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_411",
+          "name": "Grilled Corn Sandwich",
+          "category": "Sandwich & Sub",
+          "description": "4 slice",
+          "price": 80,
+          "price_inr": 80,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_412",
+          "name": "Grilled Paneer Sandwich",
+          "category": "Sandwich & Sub",
+          "description": "4 slice",
+          "price": 80,
+          "price_inr": 80,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_413",
+          "name": "Grilled Pasta Sandwich",
+          "category": "Sandwich & Sub",
+          "description": "4 slice",
+          "price": 110,
+          "price_inr": 110,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_414",
+          "name": "Open Face Sandwich",
+          "category": "Sandwich & Sub",
+          "description": "4 slice",
+          "price": 130,
+          "price_inr": 130,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_415",
+          "name": "Veg Sub",
+          "category": "Sandwich & Sub",
+          "price": 110,
+          "price_inr": 110,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_416",
+          "name": "Italian Sub",
+          "category": "Sandwich & Sub",
+          "price": 130,
+          "price_inr": 130,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_417",
+          "name": "Smoky Sub",
+          "category": "Sandwich & Sub",
+          "price": 130,
+          "price_inr": 130,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_418",
+          "name": "Haryali Sub",
+          "category": "Sandwich & Sub",
+          "price": 130,
+          "price_inr": 130,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_419",
+          "name": "Tandoori Cheese Sub",
+          "category": "Sandwich & Sub",
+          "price": 170,
+          "price_inr": 170,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_420",
+          "name": "Khulled Pizza",
+          "category": "Pizza",
+          "price": 130,
+          "price_inr": 130,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_421",
+          "name": "Crispy Chaap",
+          "category": "Snacks & Starters",
+          "price": 150,
+          "price_inr": 150,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_422",
+          "name": "Malai Chaap",
+          "category": "Snacks & Starters",
+          "price": 170,
+          "price_inr": 170,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_423",
+          "name": "Chocolate Shake",
+          "category": "Shakes & Cold Coffee",
+          "price": 90,
+          "price_inr": 90,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_424",
+          "name": "Bubble Gum Shake",
+          "category": "Shakes & Cold Coffee",
+          "price": 90,
+          "price_inr": 90,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_425",
+          "name": "Caramel Shake",
+          "category": "Shakes & Cold Coffee",
+          "price": 90,
+          "price_inr": 90,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_426",
+          "name": "Butter Scotch Shake",
+          "category": "Shakes & Cold Coffee",
+          "price": 90,
+          "price_inr": 90,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_427",
+          "name": "Strawberry Shake",
+          "category": "Shakes & Cold Coffee",
+          "price": 90,
+          "price_inr": 90,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_428",
+          "name": "Kit Kat Shake",
+          "category": "Shakes & Cold Coffee",
+          "price": 90,
+          "price_inr": 90,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_429",
+          "name": "Pineapple Shake",
+          "category": "Shakes & Cold Coffee",
+          "price": 90,
+          "price_inr": 90,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_430",
+          "name": "Cold Coffee",
+          "category": "Shakes & Cold Coffee",
+          "price": 90,
+          "price_inr": 90,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_431",
+          "name": "Oreo Shake",
+          "category": "Shakes & Cold Coffee",
+          "price": 90,
+          "price_inr": 90,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_432",
+          "name": "Paan Shake",
+          "category": "Shakes & Cold Coffee",
+          "price": 90,
+          "price_inr": 90,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_433",
+          "name": "Black Currant Shake",
+          "category": "Shakes & Cold Coffee",
+          "price": 90,
+          "price_inr": 90,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_434",
+          "name": "Blueberry Shake",
+          "category": "Shakes & Cold Coffee",
+          "price": 90,
+          "price_inr": 90,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_435",
+          "name": "Chilli Guava",
+          "category": "Summer Coolers & Mocktail",
+          "description": "Summer coolers",
+          "price": 70,
+          "price_inr": 70,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_436",
+          "name": "Grenadine",
+          "category": "Summer Coolers & Mocktail",
+          "description": "Summer coolers",
+          "price": 70,
+          "price_inr": 70,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_437",
+          "name": "Masala Mojito",
+          "category": "Summer Coolers & Mocktail",
+          "price": 70,
+          "price_inr": 70,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_438",
+          "name": "Watermelon Cooler",
+          "category": "Summer Coolers & Mocktail",
+          "description": "Summer coolers",
+          "price": 70,
+          "price_inr": 70,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_439",
+          "name": "Spicy Mango Cooler",
+          "category": "Summer Coolers & Mocktail",
+          "description": "Summer coolers",
+          "price": 70,
+          "price_inr": 70,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_440",
+          "name": "Mint Mocktail",
+          "category": "Summer Coolers & Mocktail",
+          "description": "Mocktail",
+          "price": 70,
+          "price_inr": 70,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_441",
+          "name": "Bubble Gum Mocktail",
+          "category": "Summer Coolers & Mocktail",
+          "description": "Mocktail",
+          "price": 70,
+          "price_inr": 70,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_442",
+          "name": "Watermelon Mocktail",
+          "category": "Summer Coolers & Mocktail",
+          "description": "Mocktail",
+          "price": 70,
+          "price_inr": 70,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_443",
+          "name": "Spicy Mango Mocktail",
+          "category": "Summer Coolers & Mocktail",
+          "description": "Mocktail",
+          "price": 70,
+          "price_inr": 70,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_444",
+          "name": "Lemon Ice Tea",
+          "category": "Summer Coolers & Mocktail",
+          "price": 70,
+          "price_inr": 70,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_445",
+          "name": "Simply Veg Pizza",
+          "category": "Pizza",
+          "description": "Cheese & single veg",
+          "price": 130,
+          "price_inr": 130,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 130
+            },
+            {
+              "name": "Medium",
+              "price": 260
+            },
+            {
+              "name": "Large",
+              "price": 380
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_446",
+          "name": "Country Feast Pizza",
+          "category": "Pizza",
+          "description": "Onion capsicum & fresh tomato",
+          "price": 170,
+          "price_inr": 170,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 170
+            },
+            {
+              "name": "Medium",
+              "price": 300
+            },
+            {
+              "name": "Large",
+              "price": 480
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_447",
+          "name": "Farm Fresh Pizza",
+          "category": "Pizza",
+          "description": "Onion capsicum fresh tomato & mushroom",
+          "price": 170,
+          "price_inr": 170,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 170
+            },
+            {
+              "name": "Medium",
+              "price": 300
+            },
+            {
+              "name": "Large",
+              "price": 480
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_448",
+          "name": "Mexican Green Wave Pizza",
+          "category": "Pizza",
+          "description": "Onion capsicum fresh tomato & jalapeno",
+          "price": 170,
+          "price_inr": 170,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 170
+            },
+            {
+              "name": "Medium",
+              "price": 300
+            },
+            {
+              "name": "Large",
+              "price": 480
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_449",
+          "name": "Double Cheese Margherita",
+          "category": "Pizza",
+          "description": "Loaded with extra cheese",
+          "price": 170,
+          "price_inr": 170,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 170
+            },
+            {
+              "name": "Medium",
+              "price": 300
+            },
+            {
+              "name": "Large",
+              "price": 480
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_450",
+          "name": "Kurkure Pizza",
+          "category": "Pizza",
+          "description": "Sweet corn mushroom paneer & kurkure",
+          "price": 170,
+          "price_inr": 170,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 170
+            },
+            {
+              "name": "Medium",
+              "price": 300
+            },
+            {
+              "name": "Large",
+              "price": 480
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_451",
+          "name": "Chilli Garlic Pizza",
+          "category": "Pizza",
+          "description": "Paneer tomato & jalapeno",
+          "price": 170,
+          "price_inr": 170,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 170
+            },
+            {
+              "name": "Medium",
+              "price": 300
+            },
+            {
+              "name": "Large",
+              "price": 480
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_452",
+          "name": "Hawaiian Delight Pizza",
+          "category": "Pizza",
+          "description": "Gold corn paneer & jalapeno",
+          "price": 190,
+          "price_inr": 190,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 190
+            },
+            {
+              "name": "Medium",
+              "price": 350
+            },
+            {
+              "name": "Large",
+              "price": 550
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_453",
+          "name": "Hot 5 Pepper Pizza",
+          "category": "Pizza",
+          "description": "Capsicum green chilli red paprika red chilli & jalapeno",
+          "price": 190,
+          "price_inr": 190,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 190
+            },
+            {
+              "name": "Medium",
+              "price": 350
+            },
+            {
+              "name": "Large",
+              "price": 560
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_454",
+          "name": "Makhni Pizza",
+          "category": "Pizza",
+          "description": "Onion jalapeno mushroom paneer",
+          "price": 190,
+          "price_inr": 190,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 190
+            },
+            {
+              "name": "Medium",
+              "price": 350
+            },
+            {
+              "name": "Large",
+              "price": 560
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_455",
+          "name": "Classic Pizza",
+          "category": "Pizza",
+          "description": "Gold corn jalapeno & black olives",
+          "price": 190,
+          "price_inr": 190,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 190
+            },
+            {
+              "name": "Medium",
+              "price": 360
+            },
+            {
+              "name": "Large",
+              "price": 560
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_456",
+          "name": "Spicy Delight Pizza",
+          "category": "Pizza",
+          "description": "Gold corn jalapeno & red paprika",
+          "price": 190,
+          "price_inr": 190,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 190
+            },
+            {
+              "name": "Medium",
+              "price": 360
+            },
+            {
+              "name": "Large",
+              "price": 560
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_457",
+          "name": "Peppy Paneer Pizza",
+          "category": "Pizza",
+          "description": "Crisp capsicum red paprika & paneer",
+          "price": 190,
+          "price_inr": 190,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 190
+            },
+            {
+              "name": "Medium",
+              "price": 360
+            },
+            {
+              "name": "Large",
+              "price": 560
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_458",
+          "name": "Veggie Paradise Pizza",
+          "category": "Pizza",
+          "description": "Crisp capsicum red paprika babycorn & black olives",
+          "price": 190,
+          "price_inr": 190,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 190
+            },
+            {
+              "name": "Medium",
+              "price": 360
+            },
+            {
+              "name": "Large",
+              "price": 560
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_459",
+          "name": "Pasta Pizza",
+          "category": "Pizza",
+          "description": "Onion capsicum & Boiled pasta",
+          "price": 190,
+          "price_inr": 190,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 190
+            },
+            {
+              "name": "Medium",
+              "price": 360
+            },
+            {
+              "name": "Large",
+              "price": 560
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_460",
+          "name": "Punjabi Tadka Pizza",
+          "category": "Pizza",
+          "description": "Onion tomato babycorn paneer capsicum & jalapeno (Extra cheese)",
+          "price": 230,
+          "price_inr": 230,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 230
+            },
+            {
+              "name": "Medium",
+              "price": 400
+            },
+            {
+              "name": "Large",
+              "price": 600
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_461",
+          "name": "Tandoori Pizza",
+          "category": "Pizza",
+          "description": "Onion capsicum mushroom gold corn & paneer (Extra cheese)",
+          "price": 230,
+          "price_inr": 230,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 230
+            },
+            {
+              "name": "Medium",
+              "price": 420
+            },
+            {
+              "name": "Large",
+              "price": 600
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_462",
+          "name": "Exotica Pizza",
+          "category": "Pizza",
+          "description": "Capsicum babycorn red paprika jalapeno paneer & black olive (Extra cheese)",
+          "price": 230,
+          "price_inr": 230,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 230
+            },
+            {
+              "name": "Medium",
+              "price": 420
+            },
+            {
+              "name": "Large",
+              "price": 600
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_463",
+          "name": "Vegstack Pizza",
+          "category": "Pizza",
+          "description": "Onion capsicum jalapeno & mushroom (Extra cheese)",
+          "price": 230,
+          "price_inr": 230,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 230
+            },
+            {
+              "name": "Medium",
+              "price": 420
+            },
+            {
+              "name": "Large",
+              "price": 600
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_464",
+          "name": "Achari Pizza",
+          "category": "Pizza",
+          "description": "Onion capsicum jalapeno paneer tomato (Extra cheese)",
+          "price": 230,
+          "price_inr": 230,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 230
+            },
+            {
+              "name": "Medium",
+              "price": 420
+            },
+            {
+              "name": "Large",
+              "price": 600
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_465",
+          "name": "Veg Single Pizza Mania",
+          "category": "Pizza",
+          "description": "Onion capsicum tomato sweet corn",
+          "price": 70,
+          "price_inr": 70,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 70
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_466",
+          "name": "Veg Double Pizza Mania",
+          "category": "Pizza",
+          "description": "Onion capsicum tomato paneer jalapeno sweet corn",
+          "price": 85,
+          "price_inr": 85,
+          "variants": [
+            {
+              "name": "Regular",
+              "price": 85
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_467",
+          "name": "Choco Lava",
+          "category": "Snacks & Starters",
+          "price": 100,
+          "price_inr": 100,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_468",
+          "name": "Mexican Wrap",
+          "category": "Wrap & Roll",
+          "price": 70,
+          "price_inr": 70,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_469",
+          "name": "Sweet Chilli Wrap",
+          "category": "Wrap & Roll",
+          "price": 90,
+          "price_inr": 90,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_470",
+          "name": "Spicy Paneer Wrap",
+          "category": "Wrap & Roll",
+          "price": 100,
+          "price_inr": 100,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_471",
+          "name": "Crazy Cheese Wrap",
+          "category": "Wrap & Roll",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_472",
+          "name": "Makhni Roll",
+          "category": "Wrap & Roll",
+          "price": 150,
+          "price_inr": 150,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_473",
+          "name": "Bread Sticks",
+          "category": "Snacks & Starters",
+          "description": "With dip",
+          "price": 100,
+          "price_inr": 100,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_474",
+          "name": "Stuffed Garlic Bread",
+          "category": "Snacks & Starters",
+          "description": "With dip",
+          "price": 150,
+          "price_inr": 150,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_475",
+          "name": "Red Sauce Pasta",
+          "category": "Snacks & Starters",
+          "price": 130,
+          "price_inr": 130,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_476",
+          "name": "White Sauce Pasta",
+          "category": "Snacks & Starters",
+          "price": 130,
+          "price_inr": 130,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_477",
+          "name": "Spicy Paneer Salad",
+          "category": "Salad",
+          "description": "Hot",
+          "price": 150,
+          "price_inr": 150,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_478",
+          "name": "Mix Handi Pasta",
+          "category": "Snacks & Starters",
+          "price": 170,
+          "price_inr": 170,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_479",
+          "name": "Cheese Parcel",
+          "category": "Snacks & Starters",
+          "price": 150,
+          "price_inr": 150,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_480",
+          "name": "Calazone Pocket",
+          "category": "Snacks & Starters",
+          "price": 150,
+          "price_inr": 150,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_481",
+          "name": "Cheese Calazone Pocket",
+          "category": "Snacks & Starters",
+          "price": 160,
+          "price_inr": 160,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_482",
+          "name": "Personal Combo",
+          "category": "Combos",
+          "description": "One reg.pizza veg treat + choco Lava +750 ml coke",
+          "price": 280,
+          "price_inr": 280,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_483",
+          "name": "Share Combo",
+          "category": "Combos",
+          "description": "One med.pizza veg treat + stuffed garlic + 1 ltr coke",
+          "price": 450,
+          "price_inr": 450,
+          "is_veg": true,
+          "available": true
+        }
+      ]
+    },
+    "rest_05": {
+      "id": "rest_05",
+      "name": "Golden Meal Restaurant",
+      "area": "Kalanwali Mandi",
+      "address": "Kalanwali Mandi",
+      "distance_km": 1.0,
+      "commission_percent": 30,
+      "commissionPercent": 30,
+      "is_open": true,
+      "categories": [
+        "Egg",
+        "Chicken",
+        "Boneless Chicken",
+        "Fish",
+        "Salad & Raita",
+        "Snacks & Papad",
+        "Paneer"
+      ],
+      "menu": [
+        {
+          "id": "item_501",
+          "name": "Bhurji Egg",
+          "category": "Egg",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_502",
+          "name": "Omelette Egg",
+          "category": "Egg",
+          "price": 60,
+          "price_inr": 60,
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_503",
+          "name": "Egg Curry",
+          "category": "Egg",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_504",
+          "name": "Egg Pakoda",
+          "category": "Egg",
+          "price": 35,
+          "price_inr": 35,
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_505",
+          "name": "Tandoori Chicken",
+          "category": "Chicken",
+          "price": 360,
+          "price_inr": 360,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 360
+            },
+            {
+              "name": "Full",
+              "price": 600
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_506",
+          "name": "Afghani Chicken",
+          "category": "Chicken",
+          "price": 360,
+          "price_inr": 360,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 360
+            },
+            {
+              "name": "Full",
+              "price": 660
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_507",
+          "name": "Chicken Tikka",
+          "category": "Chicken",
+          "price": 360,
+          "price_inr": 360,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 360
+            },
+            {
+              "name": "Full",
+              "price": 600
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_508",
+          "name": "Chicken Malai Tikka",
+          "category": "Chicken",
+          "price": 360,
+          "price_inr": 360,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 360
+            },
+            {
+              "name": "Full",
+              "price": 660
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_509",
+          "name": "Boneless KFC Chicken Pakoda",
+          "category": "Boneless Chicken",
+          "price": 420,
+          "price_inr": 420,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 420
+            },
+            {
+              "name": "Full",
+              "price": 755
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_510",
+          "name": "Boneless Butter Chicken",
+          "category": "Boneless Chicken",
+          "price": 420,
+          "price_inr": 420,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 420
+            },
+            {
+              "name": "Full",
+              "price": 720
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_511",
+          "name": "Boneless Kadai Chicken",
+          "category": "Boneless Chicken",
+          "price": 420,
+          "price_inr": 420,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 420
+            },
+            {
+              "name": "Full",
+              "price": 720
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_512",
+          "name": "Boneless Lemon Chicken",
+          "category": "Boneless Chicken",
+          "price": 360,
+          "price_inr": 360,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 360
+            },
+            {
+              "name": "Full",
+              "price": 630
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_513",
+          "name": "Boneless Chicken Do Pyaza",
+          "category": "Boneless Chicken",
+          "price": 360,
+          "price_inr": 360,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 360
+            },
+            {
+              "name": "Full",
+              "price": 630
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_514",
+          "name": "Boneless Rara Chicken",
+          "category": "Boneless Chicken",
+          "price": 420,
+          "price_inr": 420,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 420
+            },
+            {
+              "name": "Full",
+              "price": 720
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_515",
+          "name": "Boneless Chicken Masala",
+          "category": "Boneless Chicken",
+          "price": 360,
+          "price_inr": 360,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 360
+            },
+            {
+              "name": "Full",
+              "price": 630
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_516",
+          "name": "Boneless Home Style Chicken",
+          "category": "Boneless Chicken",
+          "price": 340,
+          "price_inr": 340,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 340
+            },
+            {
+              "name": "Full",
+              "price": 600
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_517",
+          "name": "Boneless Chilli Chicken",
+          "category": "Boneless Chicken",
+          "price": 360,
+          "price_inr": 360,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 360
+            },
+            {
+              "name": "Full",
+              "price": 630
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_518",
+          "name": "Boneless Dahi Chicken",
+          "category": "Boneless Chicken",
+          "price": 360,
+          "price_inr": 360,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 360
+            },
+            {
+              "name": "Full",
+              "price": 700
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_519",
+          "name": "Boneless Tawa Chicken",
+          "category": "Boneless Chicken",
+          "price": 360,
+          "price_inr": 360,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 360
+            },
+            {
+              "name": "Full",
+              "price": 700
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_520",
+          "name": "Boneless Punjabi Chicken",
+          "category": "Boneless Chicken",
+          "price": 340,
+          "price_inr": 340,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 340
+            },
+            {
+              "name": "Full",
+              "price": 700
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_521",
+          "name": "Chicken Do Pyaza",
+          "category": "Chicken",
+          "price": 300,
+          "price_inr": 300,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 300
+            },
+            {
+              "name": "Full",
+              "price": 540
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_522",
+          "name": "Rara Chicken",
+          "category": "Chicken",
+          "price": 360,
+          "price_inr": 360,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 360
+            },
+            {
+              "name": "Full",
+              "price": 600
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_523",
+          "name": "Chicken Masala",
+          "category": "Chicken",
+          "price": 300,
+          "price_inr": 300,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 300
+            },
+            {
+              "name": "Full",
+              "price": 540
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_524",
+          "name": "Home Style Chicken",
+          "category": "Chicken",
+          "price": 280,
+          "price_inr": 280,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 280
+            },
+            {
+              "name": "Full",
+              "price": 460
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_525",
+          "name": "Chilli Chicken",
+          "category": "Chicken",
+          "price": 300,
+          "price_inr": 300,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 300
+            },
+            {
+              "name": "Full",
+              "price": 540
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_526",
+          "name": "Dahi Chicken",
+          "category": "Chicken",
+          "price": 300,
+          "price_inr": 300,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 300
+            },
+            {
+              "name": "Full",
+              "price": 600
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_527",
+          "name": "Tawa Chicken",
+          "category": "Chicken",
+          "price": 300,
+          "price_inr": 300,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 300
+            },
+            {
+              "name": "Full",
+              "price": 600
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_528",
+          "name": "Punjabi Chicken",
+          "category": "Chicken",
+          "price": 280,
+          "price_inr": 280,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 280
+            },
+            {
+              "name": "Full",
+              "price": 480
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_529",
+          "name": "Home Chilli Chicken",
+          "category": "Chicken",
+          "price": 300,
+          "price_inr": 300,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 300
+            },
+            {
+              "name": "Full",
+              "price": 540
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_530",
+          "name": "Fish Pakoda",
+          "category": "Fish",
+          "price": 300,
+          "price_inr": 300,
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_531",
+          "name": "Simple Salad",
+          "category": "Salad & Raita",
+          "price": 60,
+          "price_inr": 60,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_532",
+          "name": "Dahi Raita",
+          "category": "Salad & Raita",
+          "price": 60,
+          "price_inr": 60,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_533",
+          "name": "Boondi Raita",
+          "category": "Salad & Raita",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_534",
+          "name": "Masala Papad",
+          "category": "Snacks & Papad",
+          "price": 25,
+          "price_inr": 25,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_535",
+          "name": "Dry Papad",
+          "category": "Snacks & Papad",
+          "price": 25,
+          "price_inr": 25,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_536",
+          "name": "Fry Papad",
+          "category": "Snacks & Papad",
+          "price": 25,
+          "price_inr": 25,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_537",
+          "name": "Dahi Fry",
+          "category": "Salad & Raita",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_538",
+          "name": "Chicken Pakoda",
+          "category": "Chicken",
+          "price": 300,
+          "price_inr": 300,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 300
+            },
+            {
+              "name": "Full",
+              "price": 600
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_539",
+          "name": "KFC Chicken Pakoda",
+          "category": "Chicken",
+          "price": 360,
+          "price_inr": 360,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 360
+            },
+            {
+              "name": "Full",
+              "price": 660
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_540",
+          "name": "Butter Chicken",
+          "category": "Chicken",
+          "price": 360,
+          "price_inr": 360,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 360
+            },
+            {
+              "name": "Full",
+              "price": 600
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_541",
+          "name": "Kadai Chicken",
+          "category": "Chicken",
+          "price": 360,
+          "price_inr": 360,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 360
+            },
+            {
+              "name": "Full",
+              "price": 600
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_542",
+          "name": "Lemon Chicken",
+          "category": "Chicken",
+          "price": 300,
+          "price_inr": 300,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 300
+            },
+            {
+              "name": "Full",
+              "price": 540
+            }
+          ],
+          "is_veg": false,
+          "available": true
+        },
+        {
+          "id": "item_543",
+          "name": "Paneer Tikka",
+          "category": "Paneer",
+          "price": 240,
+          "price_inr": 240,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_544",
+          "name": "Paneer Malai Tikka",
+          "category": "Paneer",
+          "price": 265,
+          "price_inr": 265,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_545",
+          "name": "Cheese Chilli Paneer",
+          "category": "Paneer",
+          "price": 265,
+          "price_inr": 265,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_546",
+          "name": "Cheese Finger",
+          "category": "Paneer",
+          "price": 215,
+          "price_inr": 215,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_547",
+          "name": "Shahi Paneer",
+          "category": "Paneer",
+          "price": 240,
+          "price_inr": 240,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_548",
+          "name": "Kadai Paneer",
+          "category": "Paneer",
+          "price": 215,
+          "price_inr": 215,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_549",
+          "name": "Paneer Do Pyaza",
+          "category": "Paneer",
+          "price": 265,
+          "price_inr": 265,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_550",
+          "name": "Peanuts Simple",
+          "category": "Snacks & Papad",
+          "price": 60,
+          "price_inr": 60,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_551",
+          "name": "Chana Chaat",
+          "category": "Snacks & Papad",
+          "price": 60,
+          "price_inr": 60,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_552",
+          "name": "Chana Masala",
+          "category": "Snacks & Papad",
+          "price": 85,
+          "price_inr": 85,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_553",
+          "name": "Peanuts Chaat",
+          "category": "Snacks & Papad",
+          "price": 105,
+          "price_inr": 105,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_554",
+          "name": "Peanuts Salad",
+          "category": "Salad & Raita",
+          "price": 105,
+          "price_inr": 105,
+          "is_veg": true,
+          "available": true
+        }
+      ]
+    },
+    "rest_06": {
+      "id": "rest_06",
+      "name": "Sunny Mani Cafe",
+      "area": "Kalanwali Mandi",
+      "address": "Kalanwali Mandi",
+      "distance_km": 1.0,
+      "commission_percent": 30,
+      "commissionPercent": 30,
+      "is_open": true,
+      "categories": [
+        "Momos & Roll",
+        "Maggi & Taco",
+        "Burger",
+        "Dessert & Garlic Bread",
+        "Patty & Finger",
+        "Fries",
+        "Pizza",
+        "Parcel & Calazone",
+        "Pasta",
+        "Wraps & Sub",
+        "Sandwich",
+        "Dips",
+        "Kulhad Pizza",
+        "Salad",
+        "Mocktail",
+        "Coffee & Shakes",
+        "Combos"
+      ],
+      "menu": [
+        {
+          "id": "item_601",
+          "name": "Steam Momos",
+          "category": "Momos & Roll",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_602",
+          "name": "Fry Momos",
+          "category": "Momos & Roll",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_603",
+          "name": "KFC Momos",
+          "category": "Momos & Roll",
+          "price": 160,
+          "price_inr": 160,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_604",
+          "name": "Afghani Momos",
+          "category": "Momos & Roll",
+          "price": 180,
+          "price_inr": 180,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_605",
+          "name": "Tandoori Momos",
+          "category": "Momos & Roll",
+          "price": 180,
+          "price_inr": 180,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_606",
+          "name": "Spring Roll",
+          "category": "Momos & Roll",
+          "price": 145,
+          "price_inr": 145,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_607",
+          "name": "Crunchy KFC Spring Roll",
+          "category": "Momos & Roll",
+          "price": 180,
+          "price_inr": 180,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_608",
+          "name": "Cheese Corn Roll",
+          "category": "Momos & Roll",
+          "price": 160,
+          "price_inr": 160,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_609",
+          "name": "Simple Maggi",
+          "category": "Maggi & Taco",
+          "price": 60,
+          "price_inr": 60,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_610",
+          "name": "Vegetable Maggi",
+          "category": "Maggi & Taco",
+          "price": 85,
+          "price_inr": 85,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_611",
+          "name": "All in one Maggi",
+          "category": "Maggi & Taco",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_612",
+          "name": "Paneer Taco",
+          "category": "Maggi & Taco",
+          "price": 145,
+          "price_inr": 145,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_613",
+          "name": "Choco Lava",
+          "category": "Dessert & Garlic Bread",
+          "price": 110,
+          "price_inr": 110,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_614",
+          "name": "Choco Lava Mani Special",
+          "category": "Dessert & Garlic Bread",
+          "price": 145,
+          "price_inr": 145,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_615",
+          "name": "Bread Sticks",
+          "category": "Dessert & Garlic Bread",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_616",
+          "name": "Stuffed Garlic Bread",
+          "category": "Dessert & Garlic Bread",
+          "price": 170,
+          "price_inr": 170,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_617",
+          "name": "Cheese Stuffed Garlic Bread",
+          "category": "Dessert & Garlic Bread",
+          "price": 190,
+          "price_inr": 190,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_618",
+          "name": "Veggie Cheese Garlic Bread",
+          "category": "Dessert & Garlic Bread",
+          "price": 205,
+          "price_inr": 205,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_619",
+          "name": "Aloo Tikki Burger",
+          "category": "Burger",
+          "price": 50,
+          "price_inr": 50,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_620",
+          "name": "Royal Burger",
+          "category": "Burger",
+          "price": 60,
+          "price_inr": 60,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_621",
+          "name": "Veg Delight Burger",
+          "category": "Burger",
+          "price": 70,
+          "price_inr": 70,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_622",
+          "name": "Cheese Burger",
+          "category": "Burger",
+          "price": 110,
+          "price_inr": 110,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_623",
+          "name": "Punjabi Burger",
+          "category": "Burger",
+          "price": 110,
+          "price_inr": 110,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_624",
+          "name": "Mushroom Burger",
+          "category": "Burger",
+          "price": 110,
+          "price_inr": 110,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_625",
+          "name": "Paneer Burger",
+          "category": "Burger",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_626",
+          "name": "Double Tikki Burger",
+          "category": "Burger",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_627",
+          "name": "Kurkure Crunchy Burger",
+          "category": "Burger",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_628",
+          "name": "Kurkure Crunchy Paneer Burger",
+          "category": "Burger",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_629",
+          "name": "Italian Taco",
+          "category": "Maggi & Taco",
+          "price": 170,
+          "price_inr": 170,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_630",
+          "name": "Veg Patty",
+          "category": "Patty & Finger",
+          "price": 50,
+          "price_inr": 50,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_631",
+          "name": "Paneer Patty",
+          "category": "Patty & Finger",
+          "price": 60,
+          "price_inr": 60,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_632",
+          "name": "Cheese Patty",
+          "category": "Patty & Finger",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_633",
+          "name": "Veg Finger",
+          "category": "Patty & Finger",
+          "price": 145,
+          "price_inr": 145,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_634",
+          "name": "Handmade Paneer Finger",
+          "category": "Patty & Finger",
+          "price": 220,
+          "price_inr": 220,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_635",
+          "name": "French Fries",
+          "category": "Fries",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_636",
+          "name": "Masala Fries",
+          "category": "Fries",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_637",
+          "name": "Peri Peri Fries",
+          "category": "Fries",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_638",
+          "name": "Cheesy Fries",
+          "category": "Fries",
+          "price": 160,
+          "price_inr": 160,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_639",
+          "name": "Tandoori Fries",
+          "category": "Fries",
+          "price": 145,
+          "price_inr": 145,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_640",
+          "name": "Makhni Fries",
+          "category": "Fries",
+          "price": 145,
+          "price_inr": 145,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_641",
+          "name": "Veg Single Pizza Mania",
+          "category": "Pizza",
+          "description": "Onion, Capsicum, Tomato, Sweet Corn",
+          "price": 85,
+          "price_inr": 85,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_642",
+          "name": "Veg Double Pizza Mania",
+          "category": "Pizza",
+          "description": "Onion, Capsicum, Tomato, Paneer, Sweet Corn",
+          "price": 110,
+          "price_inr": 110,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_643",
+          "name": "Triple Veg Double Pizza Mania",
+          "category": "Pizza",
+          "price": 145,
+          "price_inr": 145,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_644",
+          "name": "Paneer Masala Pizza",
+          "category": "Pizza",
+          "description": "Onion, Paneer, Tandoori Sauce",
+          "price": 170,
+          "price_inr": 170,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 170
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 325
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 480
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_645",
+          "name": "Fresh Veg Pizza",
+          "category": "Pizza",
+          "description": "Onion, Capsicum",
+          "price": 170,
+          "price_inr": 170,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 170
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 325
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 480
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_646",
+          "name": "Corn Spicy Pizza",
+          "category": "Pizza",
+          "description": "Onion, Corn, Makhani Sauce",
+          "price": 170,
+          "price_inr": 170,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 170
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 325
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 480
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_647",
+          "name": "Paneer Hot Pizza",
+          "category": "Pizza",
+          "description": "Paneer, Jalapeno, Makhani Sauce",
+          "price": 170,
+          "price_inr": 170,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 170
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 325
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 480
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_648",
+          "name": "Country Feast Pizza",
+          "category": "Pizza",
+          "description": "Onion, Capsicum & Fresh Tomato",
+          "price": 190,
+          "price_inr": 190,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 190
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 350
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 540
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_649",
+          "name": "Farm Fresh Pizza",
+          "category": "Pizza",
+          "description": "Onion, Capsicum, Fresh Tomato & Mushroom",
+          "price": 190,
+          "price_inr": 190,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 190
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 350
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 540
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_650",
+          "name": "Mexican Green Wave Pizza",
+          "category": "Pizza",
+          "description": "Onion, Capsicum, Fresh Tomato & Jalapeno",
+          "price": 190,
+          "price_inr": 190,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 190
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 350
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 540
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_651",
+          "name": "Margherita Pizza (Double Cheese)",
+          "category": "Pizza",
+          "description": "Loaded with Extra Cheese",
+          "price": 190,
+          "price_inr": 190,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 190
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 350
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 540
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_652",
+          "name": "Hot Head Pizza",
+          "category": "Pizza",
+          "description": "Onion, Capsicum, Tomato, Green Chilli",
+          "price": 190,
+          "price_inr": 190,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 190
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 350
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 540
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_653",
+          "name": "Tax-Max Pizza",
+          "category": "Pizza",
+          "description": "Onion, Capsicum, Tomato, Corn, Cheese",
+          "price": 190,
+          "price_inr": 190,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 190
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 350
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 540
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_654",
+          "name": "Peppy Paneer Pizza",
+          "category": "Pizza",
+          "description": "Crisp Capsicum, Red Paprika & Paneer",
+          "price": 230,
+          "price_inr": 230,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 230
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 395
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 600
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_655",
+          "name": "Hawaiian Delight Pizza",
+          "category": "Pizza",
+          "description": "Onion, Paneer & Red Paprika",
+          "price": 230,
+          "price_inr": 230,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 230
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 395
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 600
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_656",
+          "name": "Classic Pizza",
+          "category": "Pizza",
+          "description": "Gold Corn, Jalapeno & Black Olive",
+          "price": 230,
+          "price_inr": 230,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 230
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 395
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 600
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_657",
+          "name": "Kurkure Pizza",
+          "category": "Pizza",
+          "description": "Onion, Capsicum, Tomato, Jalapeno, Kurkure",
+          "price": 230,
+          "price_inr": 230,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 230
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 395
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 600
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_658",
+          "name": "Hot 5 Paper Pizza",
+          "category": "Pizza",
+          "description": "Capsicum, Green Chilli, Red Paprika, Red Chilli & Jalapeno",
+          "price": 230,
+          "price_inr": 230,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 230
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 395
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 600
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_659",
+          "name": "Spicy Delight Pizza",
+          "category": "Pizza",
+          "description": "Gold Corn, Jalapeno & Red Paprika",
+          "price": 230,
+          "price_inr": 230,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 230
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 395
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 600
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_660",
+          "name": "Chilli Garlic Pizza",
+          "category": "Pizza",
+          "description": "Paneer, Tomato, Jalapeno",
+          "price": 230,
+          "price_inr": 230,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 230
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 395
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 600
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_661",
+          "name": "Veggie Paradise Pizza",
+          "category": "Pizza",
+          "description": "Crisp Capsicum, Red Paprika, Babycorn & Black Olive",
+          "price": 230,
+          "price_inr": 230,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 230
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 395
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 600
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_662",
+          "name": "Achari Pizza",
+          "category": "Pizza",
+          "description": "Onion, Capsicum, Paneer, Corn, Mushroom, Red Paprika (Extra Cheese)",
+          "price": 250,
+          "price_inr": 250,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 250
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 445
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 685
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_663",
+          "name": "Kadahi Pizza",
+          "category": "Pizza",
+          "description": "Onion, Capsicum, Red Paprika, Paneer, Tadka Sauce (Extra Cheese)",
+          "price": 250,
+          "price_inr": 250,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 250
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 445
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 685
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_664",
+          "name": "Schezwan Spicy Pizza",
+          "category": "Pizza",
+          "description": "Onion, Capsicum, Tomato, Paneer, Red Paprika, Black Olive (Extra Cheese)",
+          "price": 250,
+          "price_inr": 250,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 250
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 445
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 685
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_665",
+          "name": "Makhni Pizza",
+          "category": "Pizza",
+          "description": "Onion, Mushroom, Paneer, Jalapeno, Cheese, Makhani Sauce (Extra Cheese)",
+          "price": 250,
+          "price_inr": 250,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 250
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 445
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 685
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_666",
+          "name": "Peri Peri Paneer Pizza",
+          "category": "Pizza",
+          "description": "Onion, Capsicum, Red Paprika, Paneer, Corn (Extra Cheese)",
+          "price": 250,
+          "price_inr": 250,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 250
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 445
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 685
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_667",
+          "name": "Punjabi Tadka Pizza",
+          "category": "Pizza",
+          "description": "Onion, Capsicum, Tomato, Jalapeno, Paneer, Baby Corn (Extra Cheese)",
+          "price": 250,
+          "price_inr": 250,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 250
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 445
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 685
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_668",
+          "name": "Tandoori Pizza",
+          "category": "Pizza",
+          "description": "Onion, Capsicum, Mushroom, Gold Corn & Paneer",
+          "price": 250,
+          "price_inr": 250,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 250
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 445
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 685
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_669",
+          "name": "Tangy Pizza",
+          "category": "Pizza",
+          "description": "Extra Cheese",
+          "price": 275,
+          "price_inr": 275,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 275
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 480
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 695
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_670",
+          "name": "Exotica Pizza",
+          "category": "Pizza",
+          "description": "Capsicum, Red Paprika, Jalapeno, Baby Corn, Paneer, Black Olive (Extra Cheese)",
+          "price": 275,
+          "price_inr": 275,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 275
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 480
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 695
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_671",
+          "name": "Veg Stack Pizza",
+          "category": "Pizza",
+          "description": "Onion, Capsicum, Tomato, Paneer, Corn, Black Olive (Extra Cheese)",
+          "price": 275,
+          "price_inr": 275,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 275
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 480
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 695
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_672",
+          "name": "Nancho Spicy Pizza",
+          "category": "Pizza",
+          "price": 190,
+          "price_inr": 190,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 190
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 360
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 515
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_673",
+          "name": "Veg Lover Pizza",
+          "category": "Pizza",
+          "description": "Onion, Capsicum, Tomato, Paneer",
+          "price": 190,
+          "price_inr": 190,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 190
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 360
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 515
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_674",
+          "name": "Pasta Pizza",
+          "category": "Pizza",
+          "description": "Onion, Corn, Pasta, Paneer, Mushroom",
+          "price": 190,
+          "price_inr": 190,
+          "variants": [
+            {
+              "name": "Regular (4 Sl)",
+              "price": 190
+            },
+            {
+              "name": "Medium (6 Sl)",
+              "price": 360
+            },
+            {
+              "name": "Large (8 Sl)",
+              "price": 515
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_675",
+          "name": "Paneer Parcel",
+          "category": "Parcel & Calazone",
+          "price": 170,
+          "price_inr": 170,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_676",
+          "name": "Cheese Paneer Parcel",
+          "category": "Parcel & Calazone",
+          "price": 190,
+          "price_inr": 190,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_677",
+          "name": "Ultimate Calazone",
+          "category": "Parcel & Calazone",
+          "price": 145,
+          "price_inr": 145,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_678",
+          "name": "Cheese Calazone",
+          "category": "Parcel & Calazone",
+          "price": 170,
+          "price_inr": 170,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_679",
+          "name": "Red Pasta",
+          "category": "Pasta",
+          "price": 145,
+          "price_inr": 145,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_680",
+          "name": "White Pasta",
+          "category": "Pasta",
+          "price": 145,
+          "price_inr": 145,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_681",
+          "name": "Tandoori Mix Pasta",
+          "category": "Pasta",
+          "price": 170,
+          "price_inr": 170,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_682",
+          "name": "Mix Handy Pasta",
+          "category": "Pasta",
+          "price": 205,
+          "price_inr": 205,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_683",
+          "name": "Mexican Wrap",
+          "category": "Wraps & Sub",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_684",
+          "name": "Sweet Chilli Wrap",
+          "category": "Wraps & Sub",
+          "price": 110,
+          "price_inr": 110,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_685",
+          "name": "Paneer Wrap",
+          "category": "Wraps & Sub",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_686",
+          "name": "Crazy Cheese Wrap",
+          "category": "Wraps & Sub",
+          "price": 155,
+          "price_inr": 155,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_687",
+          "name": "Makhni Roll",
+          "category": "Wraps & Sub",
+          "price": 155,
+          "price_inr": 155,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_688",
+          "name": "Tikki Sub",
+          "category": "Wraps & Sub",
+          "price": 130,
+          "price_inr": 130,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_689",
+          "name": "Paneer Tikka Sub",
+          "category": "Wraps & Sub",
+          "price": 155,
+          "price_inr": 155,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_690",
+          "name": "Mix Sub",
+          "category": "Wraps & Sub",
+          "price": 180,
+          "price_inr": 180,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_691",
+          "name": "Special Sub",
+          "category": "Wraps & Sub",
+          "price": 215,
+          "price_inr": 215,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_692",
+          "name": "Cold Sandwich",
+          "category": "Sandwich",
+          "price": 85,
+          "price_inr": 85,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_693",
+          "name": "Veg Sandwich",
+          "category": "Sandwich",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_694",
+          "name": "Cheese Corn Sandwich",
+          "category": "Sandwich",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_695",
+          "name": "Potato Sandwich",
+          "category": "Sandwich",
+          "price": 145,
+          "price_inr": 145,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_696",
+          "name": "Tandoori Paneer Sandwich",
+          "category": "Sandwich",
+          "price": 155,
+          "price_inr": 155,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_697",
+          "name": "Mayonnaise Dip",
+          "category": "Dips",
+          "price": 25,
+          "price_inr": 25,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_698",
+          "name": "Schezwan Dip",
+          "category": "Dips",
+          "price": 25,
+          "price_inr": 25,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_699",
+          "name": "Tandoori Dip",
+          "category": "Dips",
+          "price": 25,
+          "price_inr": 25,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6100",
+          "name": "Thousand Dip",
+          "category": "Dips",
+          "price": 25,
+          "price_inr": 25,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6101",
+          "name": "Cheese Blend Dip",
+          "category": "Dips",
+          "price": 25,
+          "price_inr": 25,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6102",
+          "name": "Spicy Kulhad Pizza",
+          "category": "Kulhad Pizza",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6103",
+          "name": "Cheese Kulhad Pizza",
+          "category": "Kulhad Pizza",
+          "price": 145,
+          "price_inr": 145,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6104",
+          "name": "Punjabi Kulhad Pizza",
+          "category": "Kulhad Pizza",
+          "price": 180,
+          "price_inr": 180,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6105",
+          "name": "Vegetable Salad",
+          "category": "Salad",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6106",
+          "name": "Paneer Salad",
+          "category": "Salad",
+          "price": 155,
+          "price_inr": 155,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6107",
+          "name": "Special Salad",
+          "category": "Salad",
+          "price": 180,
+          "price_inr": 180,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6108",
+          "name": "Mint Mojito",
+          "category": "Mocktail",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6109",
+          "name": "Water Melon Mocktail",
+          "category": "Mocktail",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6110",
+          "name": "Spicy Mango Mocktail",
+          "category": "Mocktail",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6111",
+          "name": "Blue Currant Mocktail",
+          "category": "Mocktail",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6112",
+          "name": "Green Apple Mocktail",
+          "category": "Mocktail",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6113",
+          "name": "Lemon Tea",
+          "category": "Mocktail",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6114",
+          "name": "Bubble Gum Mocktail",
+          "category": "Mocktail",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6115",
+          "name": "Blue Curacao Mocktail",
+          "category": "Mocktail",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6116",
+          "name": "Hot Coffee",
+          "category": "Coffee & Shakes",
+          "price": 70,
+          "price_inr": 70,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6117",
+          "name": "Cold Coffee",
+          "category": "Coffee & Shakes",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6118",
+          "name": "Chocolate Shake",
+          "category": "Coffee & Shakes",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6119",
+          "name": "Bubblegum Shake",
+          "category": "Coffee & Shakes",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6120",
+          "name": "Butter Scotch Shake",
+          "category": "Coffee & Shakes",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6121",
+          "name": "Strawberry Shake",
+          "category": "Coffee & Shakes",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6122",
+          "name": "Kit-Kat Shake",
+          "category": "Coffee & Shakes",
+          "price": 145,
+          "price_inr": 145,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6123",
+          "name": "Oreo Shake",
+          "category": "Coffee & Shakes",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6124",
+          "name": "Vanilla Shake",
+          "category": "Coffee & Shakes",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6125",
+          "name": "Frappe Coffee",
+          "category": "Coffee & Shakes",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6126",
+          "name": "Black Current Shake",
+          "category": "Coffee & Shakes",
+          "price": 95,
+          "price_inr": 95,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6127",
+          "name": "Personal Combo",
+          "category": "Combos",
+          "description": "Any Reg Veg Treat + 750 ml Coke + 1 French Fries",
+          "price": 300,
+          "price_inr": 300,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_6128",
+          "name": "Share Combo",
+          "category": "Combos",
+          "description": "Any Med Spicy Feast + 1 Ltr. Coke + 1 Stuff Garlic",
+          "price": 575,
+          "price_inr": 575,
+          "is_veg": true,
+          "available": true
+        }
+      ]
+    },
+    "rest_07": {
+      "id": "rest_07",
+      "name": "Anand Vaishno Bhojanalya",
+      "area": "Kalanwali Mandi",
+      "address": "Kalanwali Mandi",
+      "distance_km": 1.0,
+      "commission_percent": 30,
+      "commissionPercent": 30,
+      "is_open": true,
+      "categories": [
+        "Breads & Paratha",
+        "Sabji & Dal",
+        "Paneer & Gravy",
+        "Rice & Biryani",
+        "Raita, Salad & Dahi"
+      ],
+      "menu": [
+        {
+          "id": "item_701",
+          "name": "Dahi Plate",
+          "category": "Raita, Salad & Dahi",
+          "price": 25,
+          "price_inr": 25,
+          "variants": [
+            {
+              "name": "Full",
+              "price": 25
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_702",
+          "name": "Roti Tandoori Simple",
+          "category": "Breads & Paratha",
+          "price": 7,
+          "price_inr": 7,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_703",
+          "name": "Roti Tawa",
+          "category": "Breads & Paratha",
+          "price": 10,
+          "price_inr": 10,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_704",
+          "name": "Missi Roti Pyaj",
+          "category": "Breads & Paratha",
+          "price": 25,
+          "price_inr": 25,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_705",
+          "name": "Salad Plate",
+          "category": "Raita, Salad & Dahi",
+          "price": 40,
+          "price_inr": 40,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 40
+            },
+            {
+              "name": "Full",
+              "price": 40
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_706",
+          "name": "Missi Roti",
+          "category": "Breads & Paratha",
+          "price": 13,
+          "price_inr": 13,
+          "variants": [
+            {
+              "name": "Full",
+              "price": 13
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_707",
+          "name": "Pyaj Roti",
+          "category": "Breads & Paratha",
+          "price": 20,
+          "price_inr": 20,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 20
+            },
+            {
+              "name": "Full",
+              "price": 20
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_708",
+          "name": "Lachha Paratha",
+          "category": "Breads & Paratha",
+          "price": 25,
+          "price_inr": 25,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 25
+            },
+            {
+              "name": "Full",
+              "price": 25
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_709",
+          "name": "Butter Naan",
+          "category": "Breads & Paratha",
+          "price": 40,
+          "price_inr": 40,
+          "variants": [
+            {
+              "name": "Full",
+              "price": 40
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_710",
+          "name": "Kulcha Naan",
+          "category": "Breads & Paratha",
+          "price": 50,
+          "price_inr": 50,
+          "variants": [
+            {
+              "name": "Full",
+              "price": 50
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_711",
+          "name": "Paratha Simple",
+          "category": "Breads & Paratha",
+          "price": 40,
+          "price_inr": 40,
+          "variants": [
+            {
+              "name": "Full",
+              "price": 40
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_712",
+          "name": "Garlic Naan",
+          "category": "Breads & Paratha",
+          "price": 60,
+          "price_inr": 60,
+          "variants": [
+            {
+              "name": "Full",
+              "price": 60
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_713",
+          "name": "Paratha with Dahi",
+          "category": "Breads & Paratha",
+          "price": 65,
+          "price_inr": 65,
+          "variants": [
+            {
+              "name": "Full",
+              "price": 65
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_714",
+          "name": "Paneer Paratha",
+          "category": "Breads & Paratha",
+          "price": 80,
+          "price_inr": 80,
+          "variants": [
+            {
+              "name": "Full",
+              "price": 80
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_715",
+          "name": "Gajar Matar",
+          "category": "Sabji & Dal",
+          "price": 50,
+          "price_inr": 50,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 50
+            },
+            {
+              "name": "Full",
+              "price": 80
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_716",
+          "name": "Kadhi Pakora",
+          "category": "Sabji & Dal",
+          "price": 50,
+          "price_inr": 50,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 50
+            },
+            {
+              "name": "Full",
+              "price": 80
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_717",
+          "name": "Dal Fry",
+          "category": "Sabji & Dal",
+          "price": 50,
+          "price_inr": 50,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 50
+            },
+            {
+              "name": "Full",
+              "price": 80
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_718",
+          "name": "Baingan Bharta",
+          "category": "Sabji & Dal",
+          "price": 100,
+          "price_inr": 100,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 100
+            },
+            {
+              "name": "Full",
+              "price": 100
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_719",
+          "name": "Aloo Matar",
+          "category": "Sabji & Dal",
+          "price": 50,
+          "price_inr": 50,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 50
+            },
+            {
+              "name": "Full",
+              "price": 80
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_720",
+          "name": "Dahi Fry",
+          "category": "Sabji & Dal",
+          "price": 80,
+          "price_inr": 80,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 80
+            },
+            {
+              "name": "Full",
+              "price": 80
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_721",
+          "name": "Aloo Chole",
+          "category": "Sabji & Dal",
+          "price": 50,
+          "price_inr": 50,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 50
+            },
+            {
+              "name": "Full",
+              "price": 80
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_722",
+          "name": "Tinde Sabji",
+          "category": "Sabji & Dal",
+          "price": 50,
+          "price_inr": 50,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 50
+            },
+            {
+              "name": "Full",
+              "price": 80
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_723",
+          "name": "Raita",
+          "category": "Raita, Salad & Dahi",
+          "price": 40,
+          "price_inr": 40,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 40
+            },
+            {
+              "name": "Full",
+              "price": 40
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_724",
+          "name": "Lassi Glass",
+          "category": "Raita, Salad & Dahi",
+          "price": 40,
+          "price_inr": 40,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 40
+            },
+            {
+              "name": "Full",
+              "price": 40
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_725",
+          "name": "Mix Veg",
+          "category": "Sabji & Dal",
+          "price": 90,
+          "price_inr": 90,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 90
+            },
+            {
+              "name": "Full",
+              "price": 120
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_726",
+          "name": "Rajma Gravy",
+          "category": "Sabji & Dal",
+          "price": 90,
+          "price_inr": 90,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 90
+            },
+            {
+              "name": "Full",
+              "price": 130
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_727",
+          "name": "Chole Gravy",
+          "category": "Sabji & Dal",
+          "price": 90,
+          "price_inr": 90,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 90
+            },
+            {
+              "name": "Full",
+              "price": 130
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_728",
+          "name": "Chana Masala",
+          "category": "Sabji & Dal",
+          "price": 90,
+          "price_inr": 90,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 90
+            },
+            {
+              "name": "Full",
+              "price": 130
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_729",
+          "name": "Palak Kaju",
+          "category": "Paneer & Gravy",
+          "price": 210,
+          "price_inr": 210,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 210
+            },
+            {
+              "name": "Full",
+              "price": 210
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_730",
+          "name": "Jeera Rice",
+          "category": "Rice & Biryani",
+          "price": 90,
+          "price_inr": 90,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 90
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_731",
+          "name": "Veg Biryani",
+          "category": "Rice & Biryani",
+          "price": 130,
+          "price_inr": 130,
+          "variants": [
+            {
+              "name": "Full",
+              "price": 130
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_732",
+          "name": "Dal Fry Special Desi Ghee",
+          "category": "Sabji & Dal",
+          "price": 105,
+          "price_inr": 105,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 105
+            },
+            {
+              "name": "Full",
+              "price": 130
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_733",
+          "name": "Dal Makhani",
+          "category": "Sabji & Dal",
+          "price": 105,
+          "price_inr": 105,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 105
+            },
+            {
+              "name": "Full",
+              "price": 130
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_734",
+          "name": "Aloo Gobhi",
+          "category": "Sabji & Dal",
+          "price": 50,
+          "price_inr": 50,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 50
+            },
+            {
+              "name": "Full",
+              "price": 80
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_735",
+          "name": "Shahi Paneer",
+          "category": "Paneer & Gravy",
+          "price": 130,
+          "price_inr": 130,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 130
+            },
+            {
+              "name": "Full",
+              "price": 170
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_736",
+          "name": "Kadai Paneer",
+          "category": "Paneer & Gravy",
+          "price": 130,
+          "price_inr": 130,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 130
+            },
+            {
+              "name": "Full",
+              "price": 190
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_737",
+          "name": "Palak Paneer",
+          "category": "Paneer & Gravy",
+          "price": 105,
+          "price_inr": 105,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 105
+            },
+            {
+              "name": "Full",
+              "price": 155
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_738",
+          "name": "Chole Paneer",
+          "category": "Paneer & Gravy",
+          "price": 105,
+          "price_inr": 105,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 105
+            },
+            {
+              "name": "Full",
+              "price": 155
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_739",
+          "name": "Paneer Butter Masala",
+          "category": "Paneer & Gravy",
+          "price": 130,
+          "price_inr": 130,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 130
+            },
+            {
+              "name": "Full",
+              "price": 210
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_740",
+          "name": "Paneer Bhurji",
+          "category": "Paneer & Gravy",
+          "price": 130,
+          "price_inr": 130,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 130
+            },
+            {
+              "name": "Full",
+              "price": 210
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_741",
+          "name": "Malai Kofta",
+          "category": "Paneer & Gravy",
+          "price": 130,
+          "price_inr": 130,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 130
+            },
+            {
+              "name": "Full",
+              "price": 210
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_742",
+          "name": "Sev Bhaji",
+          "category": "Paneer & Gravy",
+          "price": 90,
+          "price_inr": 90,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 90
+            },
+            {
+              "name": "Full",
+              "price": 130
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_743",
+          "name": "Matar Paneer",
+          "category": "Paneer & Gravy",
+          "price": 105,
+          "price_inr": 105,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 105
+            },
+            {
+              "name": "Full",
+              "price": 155
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_744",
+          "name": "Veg Gravy",
+          "category": "Paneer & Gravy",
+          "price": 90,
+          "price_inr": 90,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 90
+            },
+            {
+              "name": "Full",
+              "price": 130
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        }
+      ]
+    },
+    "rest_08": {
+      "id": "rest_08",
+      "name": "Sunny Variety Store",
+      "area": "Kalanwali Mandi",
+      "address": "Kalanwali Mandi",
+      "distance_km": 1.0,
+      "commission_percent": 30,
+      "commissionPercent": 30,
+      "is_open": true,
+      "categories": [
+        "Patty & Sandwich",
+        "Chaat & Corn",
+        "Shakes & Cold Coffee",
+        "Burger & Wrap",
+        "Maggie"
+      ],
+      "menu": [
+        {
+          "id": "item_801",
+          "name": "Grilled Patties",
+          "category": "Patty & Sandwich",
+          "price": 40,
+          "price_inr": 40,
+          "variants": [
+            {
+              "name": "Full",
+              "price": 40
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_802",
+          "name": "Corn Grilled Patties",
+          "category": "Patty & Sandwich",
+          "price": 45,
+          "price_inr": 45,
+          "variants": [
+            {
+              "name": "Full",
+              "price": 45
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_803",
+          "name": "Paneer Grilled Patties",
+          "category": "Patty & Sandwich",
+          "price": 50,
+          "price_inr": 50,
+          "variants": [
+            {
+              "name": "Full",
+              "price": 50
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_804",
+          "name": "Simple Sandwich",
+          "category": "Patty & Sandwich",
+          "price": 40,
+          "price_inr": 40,
+          "variants": [
+            {
+              "name": "Full",
+              "price": 40
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_805",
+          "name": "Paneer Sandwich",
+          "category": "Patty & Sandwich",
+          "price": 50,
+          "price_inr": 50,
+          "variants": [
+            {
+              "name": "Full",
+              "price": 50
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_806",
+          "name": "Chana Chaat",
+          "category": "Chaat & Corn",
+          "price": 50,
+          "price_inr": 50,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 50
+            },
+            {
+              "name": "Full",
+              "price": 90
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_807",
+          "name": "Bhel Puri",
+          "category": "Chaat & Corn",
+          "price": 40,
+          "price_inr": 40,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 40
+            },
+            {
+              "name": "Full",
+              "price": 65
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_808",
+          "name": "Sweet Corn",
+          "category": "Chaat & Corn",
+          "price": 65,
+          "price_inr": 65,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 65
+            },
+            {
+              "name": "Full",
+              "price": 105
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_809",
+          "name": "Mix Chana Paneer",
+          "category": "Chaat & Corn",
+          "price": 65,
+          "price_inr": 65,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 65
+            },
+            {
+              "name": "Full",
+              "price": 130
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_810",
+          "name": "Cold Coffee Shake",
+          "category": "Shakes & Cold Coffee",
+          "price": 80,
+          "price_inr": 80,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 80
+            },
+            {
+              "name": "Full",
+              "price": 105
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_811",
+          "name": "Cold Coffee Ice Cream Shake",
+          "category": "Shakes & Cold Coffee",
+          "price": 105,
+          "price_inr": 105,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 105
+            },
+            {
+              "name": "Full",
+              "price": 130
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_812",
+          "name": "Butterscotch Shake",
+          "category": "Shakes & Cold Coffee",
+          "price": 80,
+          "price_inr": 80,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 80
+            },
+            {
+              "name": "Full",
+              "price": 105
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_813",
+          "name": "Brownie Shake",
+          "category": "Shakes & Cold Coffee",
+          "price": 80,
+          "price_inr": 80,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 80
+            },
+            {
+              "name": "Full",
+              "price": 105
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_814",
+          "name": "Chocolate Shake",
+          "category": "Shakes & Cold Coffee",
+          "price": 80,
+          "price_inr": 80,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 80
+            },
+            {
+              "name": "Full",
+              "price": 105
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_815",
+          "name": "Oreo Shake",
+          "category": "Shakes & Cold Coffee",
+          "price": 80,
+          "price_inr": 80,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 80
+            },
+            {
+              "name": "Full",
+              "price": 105
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_816",
+          "name": "Strawberry Shake",
+          "category": "Shakes & Cold Coffee",
+          "price": 80,
+          "price_inr": 80,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 80
+            },
+            {
+              "name": "Full",
+              "price": 105
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_817",
+          "name": "Vanilla Shake",
+          "category": "Shakes & Cold Coffee",
+          "price": 105,
+          "price_inr": 105,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 105
+            },
+            {
+              "name": "Full",
+              "price": 130
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_818",
+          "name": "Kit Kat Shake",
+          "category": "Shakes & Cold Coffee",
+          "price": 130,
+          "price_inr": 130,
+          "variants": [
+            {
+              "name": "Half",
+              "price": 130
+            },
+            {
+              "name": "Full",
+              "price": 160
+            }
+          ],
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_819",
+          "name": "Burger Tikki",
+          "category": "Burger & Wrap",
+          "price": 65,
+          "price_inr": 65,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_820",
+          "name": "Cheese Burger",
+          "category": "Burger & Wrap",
+          "price": 80,
+          "price_inr": 80,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_821",
+          "name": "Paneer Burger",
+          "category": "Burger & Wrap",
+          "price": 80,
+          "price_inr": 80,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_822",
+          "name": "Paneer Wrap",
+          "category": "Burger & Wrap",
+          "price": 90,
+          "price_inr": 90,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_823",
+          "name": "Tikki Wrap",
+          "category": "Burger & Wrap",
+          "price": 105,
+          "price_inr": 105,
+          "is_veg": true,
+          "available": true
+        },
+        {
+          "id": "item_824",
+          "name": "Mix Wrap",
+          "category": "Burger & Wrap",
+          "price": 120,
+          "price_inr": 120,
+          "is_veg": true,
+          "available": true
+        }
+      ]
+    }
+  }
+}
